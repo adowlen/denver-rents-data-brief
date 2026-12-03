@@ -1,0 +1,33 @@
+ZORI mfr: rows=645 month_cols=142 range=2015-01-31..2026-10-31
+ZORI mfr: RegionType counter=Counter({'msa': 644, 'country': 1})
+ZORI mfr: Denver and US rows unique; all 142 months present, positive, contiguous
+ZORI allhomes: rows=754 month_cols=142 range=2015-01-31..2026-10-31
+ZORI allhomes: RegionType counter=Counter({'msa': 753, 'country': 1})
+ZORI allhomes: Denver and US rows unique; all 142 months present, positive, contiguous
+CPI: rows=141 expected_months=142 missing=['2025-10']
+CPI: all published values positive and unique; 2025-10 recorded as not published, never imputed
+Permits extract rows=80182
+CLASS counter=Counter({'NEW BUILDING': 30750, 'ALTERATION/TENANT FINISH': 24880, 'ADDITION': 6141, 'Alteration/Tenant Finish': 3961, 'New Building': 3299, 'PHASED CONSTRUCTION': 3146, 'REPAIR/REPLACE': 2647, 'Addition': 1059, 'Repair/Replace': 961, 'CHANGE OF CONTRACTOR': 901, 'NEW NON-BUILDING STRUCTURE': 833, 'Phased Construction': 785, 'New Non-Building Structure': 268, 'Change of Contractor': 223, 'FOUNDATION ONLY/EXCAVATION': 167, 'CHANGE OF USE ONLY': 37, 'Change of Use Only': 27, 'Foundation Only/Excavation': 21, 'SPECIAL EVENT': 13, 'MOVE': 13, 'nan': 10, 'FOUNDATION ONLY/ EXCAVATION': 10, '1 - NEW BUILDING': 9, 'WRECK': 7, 'Wreck': 6, '6 - WRECK': 4, '1 - New Building': 3, '2 - Addition to building': 1})
+cls counter=Counter({'new_building': 34061, 'alteration': 32449, 'addition': 7200, 'phased': 3931, 'admin': 1167, 'non_building': 1101, 'site_prep': 198, 'change_of_use': 64, 'other': 11})
+active counter=Counter({'True': 76296, 'False': 3886})
+is_new_building counter=Counter({'False': 46121, 'True': 34061})
+UNITS raw top values=[('nan', 57774), ('1', 21793), ('0', 535), ('2', 36), ('12', 13), ('5', 10), ('1 TWNHS UNIT', 7), ('3', 4), ('NONE', 3), ('4', 2)]
+UNITS numeric-positive rows=21860 of 80182; share of numeric values equal to 1: 0.9970; max=14.0
+UNITS zero/negative rows mapped to unknown: 536
+Permits issued in brief window 2020-01-01..2026-11-29: 31643
+Duration received->issued: negative=3356 zero=1736 positive=26551 missing_received=0
+Polarity sample, kept (duration >= 0):
+         PERMIT_NUM  DATE_RECEIVED       date                    CLASS
+2020-RESCON-0002577  1592784000000 2020-06-22 ALTERATION/TENANT FINISH
+2020-RESCON-0003585  1598227200000 2020-12-09 ALTERATION/TENANT FINISH
+2020-RESCON-0004020  1600732800000 2020-09-22           REPAIR/REPLACE
+Polarity sample, excluded (duration < 0):
+         PERMIT_NUM  DATE_RECEIVED       date                    CLASS
+2020-RESCON-0000523  1580688000000 2020-02-02 ALTERATION/TENANT FINISH
+2020-RESCON-0003579  1598227200000 2020-08-23 ALTERATION/TENANT FINISH
+2020-RESCON-0003671  1598572800000 2020-08-27 ALTERATION/TENANT FINISH
+Negative-duration split: within 2 days below zero (the alignment cluster, some stamped a second past midnight) = 3355; below -2 days = 1
+Deep-negative durations sorted: [-93]
+New-building permits in window (active + cancelled): 11734; active only: 11681; active in window, all classes: 31442
+Window reconciliation: layer in_brief_window flag (2020-01-01..2026-10-12) = 31200 rows; this brief's window (2020-01-01..2026-11-29) = 31643 rows
+AUDIT PASS

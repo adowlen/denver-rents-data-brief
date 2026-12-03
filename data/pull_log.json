@@ -1,0 +1,55 @@
+{
+ "package": "denver-rents-brief-2026-12-02",
+ "pulled_at_utc": "2026-12-03T01:05:37.524250+00:00",
+ "files": [
+  {
+   "path": "data/zori_mfr_raw.csv",
+   "url": "https://files.zillowstatic.com/research/public_csvs/zori/Metro_zori_uc_mfr_sm_month.csv",
+   "bytes": 790333,
+   "sha256": "04fbec89178f4af2facc3a4d9760be2c3ac64e5b29e4e6fbcc613e28a5eb2602"
+  },
+  {
+   "path": "data/zori_allhomes_raw.csv",
+   "url": "https://files.zillowstatic.com/research/public_csvs/zori/Metro_zori_uc_sfrcondomfr_sm_month.csv",
+   "bytes": 1091287,
+   "sha256": "a02ae5e8abaa692f411276fe75714c5148cae0a09cdaa687638241a86b212036"
+  },
+  {
+   "path": "data/cpi_u_raw.csv",
+   "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0 (series CUUR0000SA0, ranges 2015-2020 and 2021-2026)",
+   "bytes": 141,
+   "sha256": "0b7c668b1e7a078ec3fee9ac5c67295d8ab0e40abc51f3226cc5b47119f9e899",
+   "note": "rows are months; annual-average M13 rows excluded",
+   "months_not_published_by_bls": [
+    {
+     "year": 2025,
+     "month": 10,
+     "raw": "-"
+    }
+   ]
+  }
+ ],
+ "permits_layer": {
+  "path": "data/permits_extract.csv",
+  "source_layer": "/home/hatch/workspace/goals/daily-civic-data-brief/hidden_files/stack/denver/layers/permits_clean.parquet",
+  "source_snapshot_date": "2026-12-01",
+  "layer_rows": 80182,
+  "layer_sha256": "40cb4a7c55df28231b950f86d8d5e8f5770fc1f01553baddad925dd1164074cf",
+  "columns": [
+   "OBJECTID",
+   "PERMIT_NUM",
+   "CLASS",
+   "UNITS",
+   "DATE_ISSUED",
+   "DATE_RECEIVED",
+   "FINAL_DATE",
+   "date",
+   "active",
+   "cls",
+   "is_new_building",
+   "in_brief_window",
+   "NEIGHBORHOOD",
+   "VALUATION"
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "package": "denver-rents-brief-2026-12-02",
+ "cpi": {
+  "series": "BLS CPI-U, all items, U.S. city average, not seasonally adjusted (CUUR0000SA0)",
+  "months_present": 141,
+  "missing_months": [
+   "2025-10"
+  ],
+  "latest": {
+   "month": "2026-10",
+   "value": 337.511
+  },
+  "2022-10": 298.012,
+  "2016-10": 241.729,
+  "2025-09": 324.8,
+  "2026-09": 336.94
+ },
+ "rent": {
+  "mfr": {
+   "denver_nominal_latest": {
+    "month": "2026-10",
+    "value": 1741.4
+   },
+   "us_nominal_latest": {
+    "month": "2026-10",
+    "value": 1744.03
+   },
+   "denver_level_vs_us_pct": -0.15,
+   "denver_nominal_change_4y_pct_oct": -3.98,
+   "us_nominal_change_4y_pct_oct": 7.56,
+   "denver_nominal_yoy_pct_oct": -0.25,
+   "us_nominal_yoy_pct_oct": 2.49,
+   "denver_nominal_sep2026": 1749.82,
+   "denver_real_change_1y_pct_sep": -4.6,
+   "us_real_change_1y_pct_sep": -1.48,
+   "denver_real_change_4y_pct_oct": -15.22,
+   "us_real_change_4y_pct_oct": -5.03,
+   "denver_real_change_10y_pct_oct": -10.27,
+   "us_real_change_10y_pct_oct": 3.81,
+   "denver_real_q3_change_4y_pct": -15.45,
+   "denver_real_in_oct2016_dollars_latest": 1247.21,
+   "denver_nominal_oct2016": 1389.98,
+   "denver_real_peak": {
+    "month": "2021-09",
+    "value_oct2016_dollars": 1512.75
+   },
+   "denver_nominal_peak": {
+    "month": "2024-07",
+    "value": 1854.97
+   },
+   "denver_real_change_from_peak_pct": -17.55,
+   "monthly_real_saving_vs_peak_oct2016_dollars": 265.54
+  },
+  "allhomes": {
+   "denver_nominal_latest": {
+    "month": "2026-10",
+    "value": 1884.41
+   },
+   "us_nominal_latest": {
+    "month": "2026-10",
+    "value": 1913.29
+   },
+   "denver_level_vs_us_pct": -1.51,
+   "denver_nominal_change_4y_pct_oct": 1.22,
+   "us_nominal_change_4y_pct_oct": 10.72,
+   "denver_nominal_yoy_pct_oct": 0.57,
+   "us_nominal_yoy_pct_oct": 2.91,
+   "denver_nominal_sep2026": 1893.26,
+   "denver_real_change_1y_pct_sep": -3.62,
+   "us_real_change_1y_pct_sep": -1.0,
+   "denver_real_change_4y_pct_oct": -10.63,
+   "us_real_change_4y_pct_oct": -2.24,
+   "denver_real_change_10y_pct_oct": -1.65,
+   "us_real_change_10y_pct_oct": 13.06,
+   "denver_real_q3_change_4y_pct": -10.66,
+   "denver_real_in_oct2016_dollars_latest": 1349.63,
+   "denver_nominal_oct2016": 1372.23,
+   "denver_real_peak": {
+    "month": "2021-09",
+    "value_oct2016_dollars": 1544.36
+   },
+   "denver_nominal_peak": {
+    "month": "2024-07",
+    "value": 1951.6
+   },
+   "denver_real_change_from_peak_pct": -12.61,
+   "monthly_real_saving_vs_peak_oct2016_dollars": 194.73
+  }
+ },
+ "permits": {
+  "source": "City and County of Denver residential construction permits (ODC_DEV_RESIDENTIALCONSTPERMIT_P), via the Machine Readable locality stack permits layer, snapshot 2026-12-01",
+  "layer_rows_total": 80182,
+  "window": {
+   "start": "2020-01-01",
+   "end": "2026-11-29",
+   "basis": "DATE_ISSUED; 2026 is a partial year ending 2026-11-29, the last issue date in the snapshot"
+  },
+  "rows_in_window": 31643,
+  "active_in_window": 31442,
+  "cancelled_in_window": 201,
+  "new_building_active_total": 11681,
+  "new_building_by_year": {
+   "2020": 1934,
+   "2021": 2343,
+   "2022": 2002,
+   "2023": 1887,
+   "2024": 1330,
+   "2025": 1309,
+   "2026": 876
+  },
+  "all_active_by_year": {
+   "2020": 5114,
+   "2021": 5680,
+   "2022": 4879,
+   "2023": 4626,
+   "2024": 3831,
+   "2025": 3877,
+   "2026": 3435
+  },
+  "velocity_new_building": {
+   "median_days_by_year": {
+    "2020": 63.0,
+    "2021": 48.0,
+    "2022": 102.0,
+    "2023": 162.0,
+    "2024": 195.0,
+    "2025": 135.0,
+    "2026": 215.5
+   },
+   "within_30_days_pct_by_year": {
+    "2020": 34.3,
+    "2021": 41.4,
+    "2022": 24.3,
+    "2023": 12.4,
+    "2024": 13.1,
+    "2025": 16.8,
+    "2026": 12.0
+   },
+   "n": 11680
+  },
+  "velocity_all_active": {
+   "median_days_by_year": {
+    "2020": 19.0,
+    "2021": 18.0,
+    "2022": 37.0,
+    "2023": 77.0,
+    "2024": 59.0,
+    "2025": 50.0,
+    "2026": 32.0
+   },
+   "within_30_days_pct_by_year": {
+    "2020": 57.5,
+    "2021": 58.7,
+    "2022": 46.8,
+    "2023": 33.7,
+    "2024": 38.0,
+    "2025": 41.2,
+    "2026": 49.3
+   },
+   "n": 31441
+  },
+  "units_field_new_building": {
+   "rows": 11681,
+   "numeric_positive": 6498,
+   "coverage_pct": 55.6,
+   "share_of_numeric_equal_1_pct": 99.4,
+   "recorded_sum": 6678,
+   "note": "UNITS is recorded on a minority of new-building permits and is 1 on nearly every recorded row; it does not count apartment units in multifamily buildings, so this brief counts permitted buildings, not units."
+  }
+ },
+ "permits_derived": {
+  "new_building_change_2021_to_2025_pct": -44.13,
+  "new_building_change_2020_to_2025_pct": -32.32,
+  "velocity_median_ratio_2025_vs_2021": 2.81,
+  "note": "Derived from the permits section of this file; labeled derived in the brief."
+ }
+}

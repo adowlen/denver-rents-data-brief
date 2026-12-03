@@ -1,0 +1,119 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "denver_mfr_nominal_oct2026",
+   "got": 1741.4018321878675,
+   "want": 1741.4,
+   "pass": true
+  },
+  {
+   "check": "us_mfr_nominal_oct2026",
+   "got": 1744.0302165702615,
+   "want": 1744.03,
+   "pass": true
+  },
+  {
+   "check": "denver_nominal_yoy_oct_pct",
+   "got": -0.25,
+   "want": -0.25,
+   "pass": true
+  },
+  {
+   "check": "denver_real_4y_oct_pct",
+   "got": -15.22,
+   "want": -15.22,
+   "pass": true
+  },
+  {
+   "check": "denver_real_10y_oct_pct",
+   "got": -10.27,
+   "want": -10.27,
+   "pass": true
+  },
+  {
+   "check": "us_real_4y_oct_pct",
+   "got": -5.03,
+   "want": -5.03,
+   "pass": true
+  },
+  {
+   "check": "us_real_10y_oct_pct",
+   "got": 3.81,
+   "want": 3.81,
+   "pass": true
+  },
+  {
+   "check": "denver_real_1y_sep_pct",
+   "got": -4.6,
+   "want": -4.6,
+   "pass": true
+  },
+  {
+   "check": "denver_level_vs_us_pct",
+   "got": -0.15,
+   "want": -0.15,
+   "pass": true
+  },
+  {
+   "check": "permits_rows_in_window",
+   "got": 31643,
+   "want": 31643,
+   "pass": true
+  },
+  {
+   "check": "new_building_2020",
+   "got": 1934,
+   "want": 1934,
+   "pass": true
+  },
+  {
+   "check": "new_building_2021",
+   "got": 2343,
+   "want": 2343,
+   "pass": true
+  },
+  {
+   "check": "new_building_2022",
+   "got": 2002,
+   "want": 2002,
+   "pass": true
+  },
+  {
+   "check": "new_building_2023",
+   "got": 1887,
+   "want": 1887,
+   "pass": true
+  },
+  {
+   "check": "new_building_2024",
+   "got": 1330,
+   "want": 1330,
+   "pass": true
+  },
+  {
+   "check": "new_building_2025",
+   "got": 1309,
+   "want": 1309,
+   "pass": true
+  },
+  {
+   "check": "new_building_2026",
+   "got": 876,
+   "want": 876,
+   "pass": true
+  },
+  {
+   "check": "median_days_nb_2021",
+   "got": 48.0,
+   "want": 48.0,
+   "pass": true
+  },
+  {
+   "check": "median_days_nb_2025",
+   "got": 135.0,
+   "want": 135.0,
+   "pass": true
+  }
+ ]
+}
